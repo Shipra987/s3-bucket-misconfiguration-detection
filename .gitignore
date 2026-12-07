@@ -1,0 +1,14 @@
+# Secrets and credentials - never commit these
+.aws/
+*accessKeys*.csv
+*credentials*
+*.pem
+.env
+
+# Raw Scout Suite reports contain account IDs and ARNs
+scoutsuite-report*/
+
+# Python
+venv/
+__pycache__/
+*.pyc
