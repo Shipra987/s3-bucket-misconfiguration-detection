@@ -87,5 +87,9 @@ More screenshots are in the [screenshots](screenshots/) folder.
 ## Future work
 Enforce HTTPS-only access, enable versioning and logging, turn on account-wide Block Public Access, scan all regions on a schedule, and add IAM Access Analyzer, AWS Config, Security Hub and Amazon Macie. Compare with Prowler and extend to Azure and Google Cloud storage.
 
+## Documentation
+- [Project report](report/S3_Bucket_Misconfiguration_Detection_Report.docx)
+- [Presentation](report/S3_Bucket_Misconfiguration_Detection.pptx)
+
 ## Author
 Shipra Suvarna - Labmentix Cybersecurity Training Program
